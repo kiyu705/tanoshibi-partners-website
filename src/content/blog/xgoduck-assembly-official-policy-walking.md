@@ -33,7 +33,7 @@ imageAlt: "木の床の上を歩く、組み立てたばかりの二足ロボッ
 
 XGO-Duck は、Luwu Dynamics が作った小型の二足ロボットです。Pollen Robotics の「Microduck」をもとにしていて、サーボ（角度を指定して動かせるモーター）15個で動きます（[公式の技術資料](https://github.com/LuwuDynamics/xgoduck_runtime_arduino/blob/master/docs/technical_reference.md)）。
 
-選んだ理由は2つあります。1つは、もとにした Microduck（Pollen Robotics）は、新しく予約すると届くのが2027年4月以降になり、待てなかったことです。もう1つは、XGO-Duck には公式の学習用プログラム（[xgoduck_rl](https://github.com/LuwuDynamics/xgoduck_rl)）と手順が公開されていて、前回のようにシミュレーションで学習したモデルを、実機に載せるところまで試せることです。
+選んだ理由は2つあります。1つは、もとにした Microduck（Pollen Robotics）は、新しく予約すると届くのが2027年4月以降（2026年12月時点）になり、待てなかったことです。もう1つは、XGO-Duck には公式の学習用プログラム（[xgoduck_rl](https://github.com/LuwuDynamics/xgoduck_rl)）と手順が公開されていて、前回のようにシミュレーションで学習したモデルを、実機に載せるところまで試せることです。
 
 日本の販売店ドラゴンロボットラボで、電子部品キット（音声・カメラ・ToF つき、91,600円）と3Dプリント部品一式（6,000円）を買い、自分で組み立てました。キットの中身は、商品ページによると次のとおりです（[キットの商品ページ](https://robotic.dragon.biz/products/xgo-duck-kit/)）。
 
@@ -121,7 +121,7 @@ App Lab の最初の設定画面（Board configuration）で、Next を押して
 
 販売店の写真つきの組み立てガイド（[XGO-Duck 組み立てガイド](https://robotic.dragon.biz/guide/xgo-duck-assembly/)）と、公式 Wiki を見比べながら組み立てました。販売店のガイドと公式では、ステップの番号や写真が違うところがあり、見比べるのに少し手間がかかりました。
 
-### つまずいた点：ケーブルの長さの区別がつかない
+### つまずいた点：ケーブルの長さが公式の組み立て手順と違った
 
 組み立てガイドは、サーボどうしをつなぐ短いケーブルと、拡張ボードへつなぐ15cmのケーブル3本を書き分けています。商品ページの仕様でも 8cm ×12、15cm ×3 です。ところが、届いたケーブルを実際に測ると、全部15cm でした。
 
