@@ -354,7 +354,7 @@ net = ppo_networks.make_ppo_networks(
     obs_size, env.action_size,
     preprocess_observations_fn=running_statistics.normalize,
     **locomotion_params.brax_ppo_config(ENV_NAME).network_factory)
-params = model.load_params(f"{RUN_DIR}/params.pkl")
+params = model.load_params(f"{OUT_DIR}/params.pkl")
 policy = jax.jit(ppo_networks.make_inference_fn(net)(params, deterministic=True))
 
 command = jnp.array([1.0, 0.0, 0.0])                  # 前後 m/s・左右 m/s・旋回 rad/s
