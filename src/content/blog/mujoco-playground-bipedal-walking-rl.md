@@ -3,7 +3,7 @@ title: "強化学習で二足歩行を学習させる：MuJoCo Playground で四
 date: 2026-12-20
 tags: ["ロボット", "強化学習", "MuJoCo", "フィジカルAI"]
 description: "MuJoCo Playground の公式ノートブックで、四足ロボット Go1 の歩行を Colab で学習し、二足ロボット Berkeley Humanoid の歩行を WSL2＋RTX 4070 SUPER で学習した記録です。報酬を変えて学習し直し、歩き方がどう変わるかも比べました。コードと、つまずいた点を書いています。"
-draft: true
+draft: false
 image: "/static/images/blog/mujoco-playground-bipedal-walking-rl/eyecatch.jpg"
 imageAlt: "シミュレーションで歩く四足ロボット Go1（左）と二足ロボット Berkeley Humanoid（右）"
 ---
