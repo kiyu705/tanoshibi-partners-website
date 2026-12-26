@@ -1,9 +1,9 @@
 ---
 title: "二足ロボット XGO-Duck を組み立てて歩かせる：キットの組み立てから、公式の学習済みモデルで実機歩行まで"
-date: 2026-12-22
+date: 2026-12-26
 tags: ["ロボット", "XGO-Duck", "フィジカルAI", "電子工作"]
 description: "小型の二足ロボット XGO-Duck のキットを組み立て、公式の学習済みモデル（強化学習で作られた歩行モデル）で実機を歩かせた記録です。ソフトのセットアップ、サーボの ID 設定、組み立て、校正の流れと、首のサーボを逆向きに付けた失敗など、つまずいた点を写真と動画つきで書いています。"
-draft: true
+draft: false
 image: "/static/images/blog/xgoduck-assembly-official-policy-walking/eyecatch.jpg"
 imageAlt: "木の床の上を歩く、組み立てたばかりの二足ロボット XGO-Duck"
 ---
