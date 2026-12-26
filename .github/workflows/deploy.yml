@@ -5,6 +5,9 @@
 #     'true'  … dry-run（何も書き換えない。送る予定のファイルと消す予定のファイルをログに出すだけ）
 #     'false' … 本番（実際に送る・消す）← 現在はこれ（dry-run の結果を確認したうえで切り替え済み）
 #   本番への自動公開を止めたいときは、ここを 'true' に戻す PR を出してマージする
+# - 毎朝 7:17 ごろ（日本時間）にも自動実行。日付（date）が先の記事を、その日の朝に出すため（公開の予約）
+#     送り方は push と同じ（PUSH_DRY_RUN で決まる）。GitHub の混み具合で遅れることがある
+#     リポジトリに60日間動きがないと GitHub が止める。Actions の画面の「Enable workflow」で戻せる
 # - Actions の画面から手動実行（Run workflow）もできる。チェック「dry_run」は既定でオン
 #     オンのまま … dry-run
 #     オフにする … 本番（PUSH_DRY_RUN の値に関係なく、その回だけ本番で送る）
@@ -20,6 +23,9 @@ name: deploy
 on:
   push:
     branches: [main]
+  schedule:
+    # UTC で書く。22:17 UTC = 日本時間の翌朝 7:17
+    - cron: '17 22 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -35,7 +41,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  # main への push で動いたときの送り方。'true' = dry-run、'false' = 本番（main へのマージで本番に送られる）
+  # main への push と毎朝の自動実行で動いたときの送り方。'true' = dry-run、'false' = 本番（main へのマージで本番に送られる）
   PUSH_DRY_RUN: 'false'
 
 jobs:

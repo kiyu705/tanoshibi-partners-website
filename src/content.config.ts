@@ -8,6 +8,7 @@ const blog = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/blog' }),
   schema: z.object({
     title: z.string().min(1),
+    // 公開日。先の日付にすると、その日の朝まで本番に出ない（公開の予約）
     date: z.coerce.date(),
     tags: z.array(z.string()).min(1),
     description: z.string().min(1),
